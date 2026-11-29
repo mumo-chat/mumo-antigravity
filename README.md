@@ -69,17 +69,20 @@ Name `mumo` explicitly the first time so Antigravity routes through the panel in
 
 When you omit a model list, mumo seats a default panel of models from other labs, so you get independent perspectives alongside Gemini. A free account's default panel has two models; name others, such as Kimi or Grok, to add them. Antigravity calls `create_deliberation`, then `wait_for_round`, reads the grouped reactions first, summarizes the round with a link to the session on `mumo.chat`, and only appends another round when you agree.
 
-## When mumo is worth the latency tax
+## When to use mumo
+
+**Ask one model** when a single outside opinion is enough: a question for a specific lab's model, or a second read on a design choice or a stubborn bug.
+
+**Run a panel** when you want models to disagree with each other:
 
 - Architecture decisions with non-obvious tradeoffs
 - Plan or design review before commitment
 - Pre-launch pressure tests
-- Stuck debugging after repeated failed attempts
-- Pre-commit adversarial review on risky diffs (auth, payments, migrations)
+- Debugging that is still stuck after repeated attempts
+- Adversarial review of a risky diff before commit (auth, payments, migrations)
 - Strategy questions with multiple defensible framings
-- Explicit user requests
 
-Skip mumo for routine refactors, formatting, syntax help, or anything where writing a test is cheaper than a panel.
+Skip mumo for factual lookups, routine refactors, formatting, syntax help, or anything where writing a test is cheaper.
 
 ## What's in the box
 

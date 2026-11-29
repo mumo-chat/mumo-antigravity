@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.5 — 2026-11-28
+
+- The skill now covers asking a single model as well as running a panel. Its description and "When to use" section say when each fits, and the README's "When to use mumo" section does the same.
+
 ## 0.9.4 — 2026-11-28
 
 - Replace the Marketplace `suggestedPrompts` with three round-starting prompts (a cold-start Postgres vs. MongoDB comparison, an open project decision review, and an adversarial architectural-risk challenge).
