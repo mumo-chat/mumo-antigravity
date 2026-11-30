@@ -3,7 +3,7 @@
   "name": "mumo",
   "displayName": "mumo",
   "version": "0.9.5",
-  "description": "Bring Claude, GPT, Muse, Kimi & more into Antigravity. Run a multi-model panel with cross-model reactions, or ask one model for a second opinion. US & Canada only.",
+  "description": "Bring Claude, GPT, Kimi & more into Antigravity. Run a multi-model panel with cross-model reactions, or ask one model for a second opinion. US & Canada only.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Use mumo to ask Claude and GPT: Postgres or MongoDB for a new SaaS app? Show me where they agree and disagree, then give me your recommendation.",
