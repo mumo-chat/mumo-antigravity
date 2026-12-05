@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.11.0 — 2026-12-04
+
+Start from your own work.
+
+- The first starter prompt asks the agent for a few things you have discussed, or in the project, that could use another perspective, and sends the one you pick to Claude and GPT. The Postgres or MongoDB example moves to third.
+- New `rules/AGENTS.md`: the agent may offer a panel before building from a plan, when you and it are going in circles, when a design keeps growing, or before a change that is hard to undo. It only offers; a round runs when you say so.
+- The skill's description also covers "going in circles", "fresh eyes", "what are we missing" and "what should we cut".
+- The skill says to run a panel when a decision would benefit from multiple perspectives, and lists a design that keeps growing as a case.
+- README: "Run your first panel" replaces the list-models check, and "Using the panel" shows the four lines to say mid-work.
+
 ## 0.10.0 — 2026-12-02
 
 The agent reads each round itself.

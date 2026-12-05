@@ -36,19 +36,15 @@ To install straight from this repository instead: `agy plugin install https://gi
 
 Choose **Sign out** on the plugin's **Accounts** tab, then remove **Google Antigravity** under **Settings → API Keys → Connected apps** at [mumo.chat/settings/api-keys](https://mumo.chat/settings/api-keys).
 
-### Verify with a free call
+### Run your first panel
 
-Before running a full deliberation, smoke-test the connection with a read-only call (no credit consumed). Ask Antigravity:
+Start with a two-model panel. Ask Antigravity:
 
-> Ask mumo to list available models.
+> Is there anything we've discussed recently, or in this project, that could benefit from another perspective? Give me a few options, then have Claude and GPT weigh in on the one I pick.
 
-That hits `list_models` over your signed-in connection. Getting your plan's model list back confirms the OAuth grant is active and the mumo tools (`create_deliberation`, `ask_a_model`, `wait_for_round`, `append_round`, `get_session`, `share_session`, `list_sessions`, `list_models`, `get_credit`) are reachable.
+Pick one, and Antigravity sends it to both models through mumo. Each answers, then reacts to the other's answer: what it keeps, what it challenges, and what it wants explored. A round usually takes one to two minutes. You get a summary of where they agree and disagree, with a link to the full round on `mumo.chat`.
 
-Then try a quick single-model question. It is the fastest way to see mumo work:
-
-> Ask mumo what GPT thinks of this plan.
-
-That calls `ask_a_model` with one model from another lab and returns its answer in full.
+If nothing comes back, check that the plugin's **Accounts** tab shows you as signed in, then try again.
 
 ## Updating and removing
 
@@ -63,17 +59,18 @@ Your sign-in is kept. To remove the plugin, uninstall it in the Desktop app or r
 
 ## Using the panel
 
-Name `mumo` explicitly the first time so Antigravity routes through the panel instead of answering directly:
+mumo is at its best in the middle of the work, when your agent already holds the plan, the code and what you disagree about. You say one line. Your agent writes the full prompt from that context.
 
-> Ask mumo to compare Postgres and MongoDB for our event store given 50k events/day, a Postgres-experienced team, and a 3-month runway. What would we regret 6 months in?
+- **You have a plan.** "Before we move forward, share the plan with Claude and GPT via mumo. Ask them what we're missing."
+- **You and your agent disagree.** "We're going in circles. Let's call a mumo panel and ask them to weigh in."
+- **A design keeps growing.** "Get fresh eyes on this. Run a mumo panel and ask what we should cut."
+- **You want a quick check.** "Use mumo to ask GPT if this approach holds up."
 
 When you omit a model list, mumo seats a default panel of models from other labs, so you get independent perspectives alongside Gemini. A free account's default panel has two models; name others, such as Kimi or Grok, to add them. Antigravity calls `create_deliberation`, then `wait_for_round`, reads the grouped reactions first, summarizes the round with a link to the session on `mumo.chat`, and only appends another round when you agree.
 
 ## When to use mumo
 
-**Ask one model** when a single outside opinion is enough: a question for a specific lab's model, or a second read on a design choice or a stubborn bug.
-
-**Run a panel** when you want models to disagree with each other:
+**Run a panel** when something would benefit from multiple perspectives:
 
 - Architecture decisions with non-obvious tradeoffs
 - Plan or design review before commitment
@@ -82,12 +79,15 @@ When you omit a model list, mumo seats a default panel of models from other labs
 - Adversarial review of a risky diff before commit (auth, payments, migrations)
 - Strategy questions with multiple defensible framings
 
+**Ask one model** when a single outside opinion is enough: a question for a specific lab's model, or a second read on a design choice or a stubborn bug.
+
 Skip mumo for factual lookups, routine refactors, formatting, syntax help, or anything where writing a test is cheaper.
 
 ## What's in the box
 
 - **`plugin.json`** — Antigravity plugin manifest (name, version, display metadata, suggested prompts).
 - **`mcp_config.json`** — mumo MCP server config (Streamable HTTP against `https://mumo.chat/api/mcp/oauth` with browser OAuth sign-in; loads the four core deliberation tools eagerly and utility tools lazily).
+- **`rules/AGENTS.md`** — a short rule telling the agent when to offer a panel. It only ever offers; you decide whether a round runs.
 - **`skills/mumo/SKILL.md`** — the canonical skill teaching Antigravity how to use mumo: when to invoke, the deliberation loop (create → wait → read → summarize → append/stop), how to read reactions, how to write your own, and when to verify session creation.
 - **`skills/mumo/playbooks/`** — cognitive-shape playbooks loaded on demand: `contested-decision`, `design-review`, `uncertainty-expansion`, `red-team`.
 - **`skills/mumo/references/`** — reference docs: `reading-reactions`, `writing-reactions`, `model-selection`, `synthesis`, `takeaway`, `operating-notes`.
