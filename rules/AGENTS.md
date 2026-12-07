@@ -1,6 +1,6 @@
 # When to offer mumo
 
-mumo puts a question to models from other labs (Claude, GPT and others): a panel whose models answer and then react to each other, or one model for a second opinion. When a round could help, offer it to the user and let them decide. Never start a round the user has not approved.
+mumo puts a question to models from other labs (Claude, GPT and others): a panel whose models answer and then react to each other, or one model for a second opinion. When a round could help, offer it to the user and let them decide. Never start a round the user has not approved. A standing instruction from the user, such as "run a panel without asking", counts as approval. Offer only when talking with the user directly, never from a subagent or a background run.
 
 Offer a panel, in one short line, at these moments:
 

@@ -16,7 +16,7 @@ Sessions run through this plugin are used only to answer your request. They are 
 
 ### In the Antigravity Desktop app
 
-1. Install **mumo** from the Marketplace: in the app under **Customizations → Marketplace**, or with **Open in Antigravity** on the [Marketplace page](https://antigravity.google/docs/marketplace/?q=mumo&source=partner#browse-marketplace-plugins).
+1. Install **mumo** from the Marketplace: in the app under **Customizations → Marketplace**, or with **Open in Antigravity** on the [Marketplace page](https://antigravity.google/docs/marketplace/?plugin=mumo#browse-marketplace-plugins).
 2. Your browser opens to **Connect Google Antigravity to mumo**. Sign in with Google, click **Continue**, then **Allow access**.
 3. On the Antigravity confirmation page, click **Copy to Clipboard**. Paste the code into the **Paste code** field on the plugin's **Accounts** tab and click **Submit**.
 

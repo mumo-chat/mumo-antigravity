@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.1 — 2026-12-07
+
+Tighten the offer rule and Marketplace link.
+
+- `rules/AGENTS.md`: clarify that a standing instruction from the user (such as "run a panel without asking") counts as approval, and restrict unsolicited offers to direct conversations with the user (never from a subagent or background run).
+- `README.md`: update the Marketplace link to the direct `?plugin=mumo` card URL.
+
 ## 0.11.0 — 2026-12-04
 
 Start from your own work.
