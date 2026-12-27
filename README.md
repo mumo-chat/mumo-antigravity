@@ -10,17 +10,17 @@
 
 ## Your data
 
-Sessions run through this plugin are used only to answer your request. They are not used for Platform Improvement or Dataset Contribution. See the [Privacy Policy](https://mumo.chat/legal/privacy) and the [providers that serve each model](https://mumo.chat/legal/providers).
+When you connect, mumo asks whether it may use sessions from this app to evaluate and improve mumo (Platform Improvement). You can change your answer in **Settings → Privacy & Data** on mumo.chat any time. For additional information, see the [Privacy Policy](https://mumo.chat/legal/privacy) and the [providers that serve each model](https://mumo.chat/legal/providers).
 
 ## Install
 
 ### In the Antigravity Desktop app
 
 1. Install **mumo** from the Marketplace: in the app under **Customizations → Marketplace**, or with **Open in Antigravity** on the [Marketplace page](https://antigravity.google/docs/marketplace/?plugin=mumo#browse-marketplace-plugins).
-2. Your browser opens to **Connect Google Antigravity to mumo**. Sign in with Google, click **Continue**, then **Allow access**.
-3. On the Antigravity confirmation page, click **Copy to Clipboard**. Paste the code into the **Paste code** field on the plugin's **Accounts** tab and click **Submit**.
+2. On the mumo plugin page, click **Go to Accounts**, then **Sign in**.
+3. Your browser opens. Sign in with Google, click **Continue**, then **Allow access**. Back in Antigravity, the account reads **Connected**.
 
-No API key and no terminal are needed. To sign in again later, open the mumo plugin page, go to **Accounts**, choose **Sign out** if it shows as connected, then **Sign in**.
+No API key and no terminal are needed. If the sign-in fails, click **Sign in** again. To sign in again later, open the mumo plugin page, go to **Accounts**, choose **Sign out** if it shows as connected, then **Sign in**.
 
 ### With the Antigravity CLI
 
@@ -34,7 +34,7 @@ To install straight from this repository instead: `agy plugin install https://gi
 
 ### Disconnecting
 
-Choose **Sign out** on the plugin's **Accounts** tab, then remove **Google Antigravity** under **Settings → API Keys → Connected apps** at [mumo.chat/settings/api-keys](https://mumo.chat/settings/api-keys).
+Choose **Sign out** on the plugin's **Accounts** tab, then remove **Google Antigravity Remote** (Desktop app) or **Google Antigravity** (CLI) under **Settings → API / MCP → Connected apps** at [mumo.chat/settings/connect](https://mumo.chat/settings/connect).
 
 ### Run your first panel
 
