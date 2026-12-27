@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.2 — 2026-12-27
+
+Corrects the data notice, and the sign-in steps for the Desktop app.
+
+- **Your data:** When you connect, mumo asks whether it may use your sessions for Platform Improvement, and the README now says so. You can change your answer any time.
+- **Desktop sign-in:** you no longer copy a code. Sign in from the plugin's Accounts tab, and the account reads Connected. The CLI still uses a code.
+- **Disconnecting:** the README links to the right settings page and names the Desktop and CLI connections.
+
 ## 1.0.1 — 2026-12-26
 
 Clearer instructions for reading the models' reactions and writing prompts.
