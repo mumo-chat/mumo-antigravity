@@ -66,7 +66,7 @@ mumo is at its best in the middle of the work, when your agent already holds the
 - **A design keeps growing.** "Get fresh eyes on this. Run a mumo panel and ask what we should cut."
 - **You want a quick check.** "Use mumo to ask GPT if this approach holds up."
 
-When you omit a model list, mumo seats a default panel of models from other labs, so you get independent perspectives alongside Gemini. A free account's default panel has two models; name others, such as Kimi or Grok, to add them. Antigravity calls `create_deliberation`, then `wait_for_round`, reads the reactions first, summarizes the round with a link to the session on `mumo.chat`, and only appends another round when you agree.
+When you omit a model list, mumo seats a default panel of models from other labs, so you get independent perspectives alongside Gemini. The default panel has two models on every plan. To choose your own panel, name the models you want, such as Kimi or Grok; mumo Premium seats up to three. Antigravity calls `create_deliberation`, then `wait_for_round`, reads the reactions first, summarizes the round with a link to the session on `mumo.chat`, and only appends another round when you agree.
 
 ## When to use mumo
 
