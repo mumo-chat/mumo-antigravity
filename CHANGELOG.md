@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 — 2026-12-29
+
+- Your agent can now send public web pages to a mumo panel. Give it a link, and the models read the page's text.
+- Your agent can now send images to a mumo panel, so you can ask for feedback on a design or a screenshot.
+- 3-model panels no longer require selecting the models (Premium-only).
+- Answers that failed usually aren't charged, and the instructions now say so.
+
 ## 1.0.2 — 2026-12-27
 
 Corrects the data notice, and the sign-in steps for the Desktop app.
